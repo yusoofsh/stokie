@@ -29,9 +29,9 @@
     "isolatedModules": true,
     "noUncheckedIndexedAccess": true,
 
-    "baseUrl": ".",
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": ["./src/*"],
+      "data/*": ["./data/*"]
     }
   }
 }
